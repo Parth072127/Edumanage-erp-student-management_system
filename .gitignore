@@ -1,0 +1,26 @@
+@"
+# Environment and sensitive files
+.env
+.env.*
+!.env.example
+
+# Database backups and exports
+*.sql
+*.sql.zip
+*.bak
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+"@ | Set-Content ".gitignore"
+# Local database configuration
+config/config.php
